@@ -1,0 +1,158 @@
+✅ Front Page Dashboard — Detailed Requirements
+1. Layout & Navigation
+
+Left Sidebar (Sticky, Vertical):
+
+Arrange all core features (Soil Health, Crop Recommendation, Weather & Pest Alerts, Market Prices, Disease Detection, Digital Twin, Traceability, Loans & Schemes, Community Forum, Emergency Alerts, Gamification/Leaderboard).
+
+Use icons + labels (shadcn/ui + Heroicons).
+
+Sidebar collapsible with hover tooltips.
+
+Highlight active feature with animations (Framer Motion).
+
+Top Bar (Sticky, Horizontal):
+
+Logo “KRISHI-SETU” on left.
+
+Theme Toggle (Light/Dark) → top-right corner.
+
+Language Selector (Dropdown → English, Hindi, + regional dialects). On selection, entire UI translates instantly using i18n.
+
+Emergency Alert Button (red, bell icon).
+
+Location Selector:
+
+Dropdown menus for State → District → City/Village (India-wide options).
+
+Default to auto-detected GPS location with override option.
+
+2. Hero Section (Center of Page)
+
+Sliding Feature Tile (Dynamic):
+
+A large animated tile that auto-slides every 2 seconds to showcase each feature (Crop Recommendation, Disease Detection, Market Prices, etc.).
+
+Each slide shows a mini preview card (icon, metric, CTA).
+
+On click, the full feature page pops up in a gamified modal style (with animations, icons, and infographics).
+
+Floating AI Chat Assistant (Bottom-Right):
+
+Voice + text input (multilingual).
+
+Suggested prompts (e.g., “Check soil health”, “Best crop now?”, “Diagnose my crop image”).
+
+AI responses appear in chat bubbles, with quick action buttons (e.g., “View in Soil Health”).
+
+3. Gamified About Section
+
+Add an “About KRISHI-SETU” tile at the bottom of the front page.
+
+Display all app features in a gamified badge format (interactive cards that flip on hover/click).
+
+Each feature card should have:
+
+Icon + short name.
+
+One-line benefit.
+
+Progress bar or badge (e.g., “Unlocked”, “In Progress”).
+
+Features to display:
+
+Soil Health Analysis
+
+Crop Recommendation Engine
+
+Weather & Pest Alerts
+
+Market & Price Trends
+
+Disease Detection (Image Upload)
+
+Digital Twin Simulation
+
+Blockchain Traceability
+
+Loans & Subsidy Advisor
+
+Community Forum
+
+Emergency Alert System
+
+AI Chatbot Assistant
+
+Gamification & Rewards
+
+4. Visual & Interactive Enhancements
+
+Theme & Colors:
+
+Agricultural theme → green, yellow, earthy tones.
+
+Dark/light mode toggle must affect all tiles dynamically.
+
+Animations & Gamification:
+
+Sliding tiles → auto + manual navigation arrows.
+
+Pop-up modals with bouncy entrance animation (Framer Motion).
+
+Hover effects: tile glow + scale-up.
+
+Confetti animation when unlocking a feature badge.
+
+Progress meter for farmer profile in the sidebar.
+
+Charts & Visuals:
+
+Use recharts for sparkline trends (market, soil moisture).
+
+Soil Health → animated gauge.
+
+Gamification → leaderboard bar chart.
+
+5. Functional Expectations (Must Work)
+
+Sidebar navigation opens feature pages in modals (not full reload).
+
+Language selector switches all text instantly.
+
+Location dropdown filters recommendations & alerts.
+
+Sliding tile rotates features every 2 seconds, pauses on hover.
+
+Clicking sliding tile → opens gamified feature page modal.
+
+Floating chatbot handles multilingual input & persists chat history.
+
+Emergency alert triggers a toast confirmation.
+
+Gamified About section interactive + responsive.
+
+⚙️ Technical Specs
+
+React + Vite + TypeScript frontend.
+
+Tailwind CSS + shadcn/ui for styled components.
+
+Framer Motion for smooth animations.
+
+recharts for graphs and gauges.
+
+react-i18next for multilingual support.
+
+Service worker + localForage for offline-first.
+
+Fully responsive, mobile-first, hackathon-ready.
+
+🎯 Goal
+
+Deliver a 100% functional, visually stunning, interactive, and gamified front page dashboard for KRISHI-SETU. It must:
+
+Be farmer-friendly (simple icons, clean text, local language support).
+
+Contain all navigation in sidebar, dynamic sliding tile, gamified About section, floating AI chatbot, theme toggle, emergency alert, location precision, and instant multilingual translations.
+
+Look unique, attractive, professional, and hackathon-winning.

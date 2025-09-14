@@ -1,0 +1,78 @@
+Task:
+Build a professional, farmer-friendly, hackathon-ready web app dashboard named KRISHI-SETU.
+
+Context (SIH 2025 Problem Statement):
+Farmers need a personalized, localized, and AI-driven decision support system for sustainable agriculture. The system should provide real-time soil analysis, crop recommendations, weather alerts, market trends, pest/disease detection, and support multilingual voice/text/image interaction.
+
+Requirements:
+
+1. Dashboard Design (Landing Page + UI/UX)
+
+Visually stunning, modern, and professional design.
+
+Farmer-friendly → clean icons, easy navigation, and multilingual support (local dialects).
+
+Separate tiles/cards for each feature in a grid-based layout.
+
+Theme toggle button (light/dark mode) at the top-right corner.
+
+Responsive and mobile-first with smooth animations.
+
+Vibrant agriculture theme (green, yellow, earthy tones).
+
+2. Core Features (Tiles/Sections)
+
+Soil Health & Analysis → soil pH, moisture, nutrients (IoT + satellite data).
+
+Crop Recommendation Engine → yield forecast, profit margin, sustainability score.
+
+Market & Price Trends → live mandi prices, demand forecasting.
+
+Weather & Pest Alerts → personalized, location-based warnings.
+
+Emergency Alert System → SMS/voice push alerts for floods, drought, pest outbreaks.
+
+Crop Calendar → sowing, irrigation, fertilizer, harvesting reminders.
+
+Disease Detection (Image Upload) → AI diagnosis with treatment advice.
+
+Digital Twin Simulation → compare “Crop A vs Crop B” outcomes visually.
+
+Blockchain Produce Traceability → premium pricing for sustainable crops.
+
+Loans & Subsidy Advisor → government schemes and agri-fintech guidance.
+
+Community Forum → peer-to-peer farmer learning and collaboration.
+
+AI Chatbot Assistant → conversational interface for all queries.
+
+3. UI/UX & Interactivity
+
+Multilingual AI Voice Assistant (local dialects + natural speech).
+
+Interactive charts/graphs (yield, prices, weather).
+
+Smooth animations with Framer Motion.
+
+Clean cards and dashboards using shadcn/ui.
+
+Offline-first support (data sync when back online).
+
+Gamification badges/rewards for sustainable practices.
+
+Placeholder for AR field guidance in future.
+
+4. Technical Stack Expectations
+
+Build with React + Tailwind CSS for modern responsive UI.
+
+Use shadcn/ui components for professional card layouts, dashboards, charts.
+
+Framer Motion for animations and transitions.
+
+Grid-based layout with rounded corners, soft shadows, and padding.
+
+Well-structured, production-ready, hackathon-presentable code.
+
+Goal:
+Deliver a comprehensive, visually attractive, farmer-friendly dashboard for KRISHI-SETU with all core features as separate interactive tiles, easy navigation, and professional UI/UX. The solution must be hackathon presentation-ready for SIH 2025.
